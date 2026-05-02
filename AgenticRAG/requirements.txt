@@ -1,0 +1,21 @@
+# Framework IA
+langchain
+langchain-community
+langchain-openai
+
+# Vector DB
+qdrant-client
+
+# Embeddings multilingues (français)
+sentence-transformers
+
+# PDF parsing
+pypdf
+pdfplumber
+
+# Variables d'environnement
+python-dotenv
+
+# Utilitaires
+colorama
+rich
